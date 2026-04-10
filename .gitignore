@@ -66,3 +66,9 @@ dist/
 # Editor files and folders
 .vscode/
 .idea/
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+!.env.example
